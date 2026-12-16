@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+.vs/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.user
+*.vcxproj*
+*.pdb
+*.log
+captures/
+tools/
+publish/
+/out/
+/Collector/Properties/launchSettings.json
+*.etl
